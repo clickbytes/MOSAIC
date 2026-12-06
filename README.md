@@ -45,3 +45,7 @@ The graph is the canonical research index. The graph CLI emits Mermaid; the next
 ## Relationship to other work
 
 NOVA-X is a candidate engine and source of PCA/active-memory concepts; MOSAIC independently evaluates architectures and boundary economics. PHONIX may provide a sensory workload/accelerator candidate; HIS may provide a hardware lifecycle/initialization use case. No hard dependencies, submodule imports or upstream changes yet. See provenance before integrating any external code. No claim to priority, physical implementation, Windows compatibility or hardware speedup.
+
+## Current evidence
+
+M00 and M01 passed the initial CI controls: 2/8 gates (25%) for implementation and bounded acceptance. [E-0001 report](experiments/E-0001/REPORT.md). This is only framework and synthetic partition correctness, not hardware validation. Next M02: source audit and dimensional cost model. All architectural hypotheses remain open.
