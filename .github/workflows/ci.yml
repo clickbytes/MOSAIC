@@ -1,0 +1,25 @@
+name: Graph research checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 --version && git rev-parse HEAD
+      - run: python3 tools/research.py check
+      - run: python3 -m unittest discover -s tests -v
+      - run: |
+          python3 experiments/E-0001/run.py > raw.json
+          python3 experiments/E-0001/run.py > repeat.json
+          cmp raw.json repeat.json
+          sha256sum experiments/E-0001/PROTOCOL.md raw.json
+          cat raw.json
+          if test -f experiments/E-0001/results.json; then cmp raw.json experiments/E-0001/results.json; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: E-0001-evidence
+          path: raw.json

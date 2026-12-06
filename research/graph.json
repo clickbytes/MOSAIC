@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "nodes": [
+    {
+      "id": "D-0001",
+      "kind": "decision",
+      "title": "Independent boundary-economics lab and graph-first pilot",
+      "status": "done",
+      "requires": [],
+      "links": [],
+      "artifacts": [
+        "CHARTER.md",
+        "framework/README.md"
+      ]
+    },
+    {
+      "id": "Q-0001",
+      "kind": "question",
+      "title": "Where do optimal physical and logical boundaries lie?",
+      "status": "open",
+      "requires": [
+        "D-0001"
+      ],
+      "links": []
+    },
+    {
+      "id": "H-0001",
+      "kind": "hypothesis",
+      "title": "Optimal boundary depends on workload and technology",
+      "status": "open",
+      "requires": [],
+      "links": [
+        {
+          "rel": "motivates",
+          "target": "Q-0001"
+        }
+      ],
+      "falsifier": "A fixed candidate dominates across the frozen tested regimes, or modeled differences disappear with calibrated costs."
+    },
+    {
+      "id": "H-0002",
+      "kind": "hypothesis",
+      "title": "Physical and logical granularity can be optimized separately",
+      "status": "open",
+      "requires": [],
+      "links": [],
+      "falsifier": "No feasible matched-capacity improvement in the frozen granularity pilot after overheads."
+    },
+    {
+      "id": "H-0003",
+      "kind": "hypothesis",
+      "title": "Joint selection may beat independent configuration",
+      "status": "open",
+      "requires": [],
+      "links": [],
+      "falsifier": "Joint selection is dominated after search, monitoring and migration cost on held-out tasks."
+    },
+    {
+      "id": "T-0001",
+      "kind": "task",
+      "title": "Bootstrap graph infrastructure and tests (M00)",
+      "status": "active",
+      "requires": [
+        "D-0001"
+      ],
+      "links": [],
+      "artifacts": [
+        "tools/research.py",
+        "tests/test_graph.py"
+      ]
+    },
+    {
+      "id": "M-0001",
+      "kind": "model",
+      "title": "Synthetic exact partition costs, arbitrary integer units",
+      "status": "done",
+      "requires": [
+        "D-0001"
+      ],
+      "links": [],
+      "artifacts": [
+        "experiments/E-0001/PROTOCOL.md"
+      ]
+    },
+    {
+      "id": "E-0001",
+      "kind": "experiment",
+      "title": "Exact partition and Pareto smoke test (M01)",
+      "status": "planned",
+      "requires": [
+        "M-0001",
+        "T-0001"
+      ],
+      "links": [
+        {
+          "rel": "uses",
+          "target": "M-0001"
+        }
+      ],
+      "artifacts": [
+        "experiments/E-0001/PROTOCOL.md"
+      ]
+    },
+    {
+      "id": "T-0002",
+      "kind": "task",
+      "title": "Audit literature and calibrated dimensional model (M02)",
+      "status": "planned",
+      "requires": [
+        "E-0001"
+      ],
+      "links": [],
+      "artifacts": [
+        "research/SOURCES.md"
+      ]
+    },
+    {
+      "id": "T-0003",
+      "kind": "task",
+      "title": "Feasible design-space generator (M03)",
+      "status": "planned",
+      "requires": [
+        "T-0002"
+      ],
+      "links": []
+    },
+    {
+      "id": "T-0004",
+      "kind": "task",
+      "title": "Trace-driven communication model (M04)",
+      "status": "planned",
+      "requires": [
+        "T-0002"
+      ],
+      "links": []
+    },
+    {
+      "id": "T-0005",
+      "kind": "task",
+      "title": "Pareto and robust sensitivity atlas (M05)",
+      "status": "planned",
+      "requires": [
+        "T-0003",
+        "T-0004"
+      ],
+      "links": [
+        {
+          "rel": "tests",
+          "target": "H-0001"
+        },
+        {
+          "rel": "tests",
+          "target": "H-0002"
+        },
+        {
+          "rel": "tests",
+          "target": "H-0003"
+        }
+      ]
+    },
+    {
+      "id": "T-0006",
+      "kind": "task",
+      "title": "Evidence-selected subsystem prototype (M06)",
+      "status": "planned",
+      "requires": [
+        "T-0005"
+      ],
+      "links": []
+    },
+    {
+      "id": "T-0007",
+      "kind": "task",
+      "title": "Reproduction and decision atlas (M07)",
+      "status": "planned",
+      "requires": [
+        "T-0006"
+      ],
+      "links": []
+    }
+  ]
+}
