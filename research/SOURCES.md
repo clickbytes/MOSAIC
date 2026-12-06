@@ -1,0 +1,5 @@
+# Provenance and source audit queue
+
+Origin: author discussion and NOVA-X PCA documentation, read 2026-12-06 at commit [d2c5d9076553de8eced9b230ee4654c371979c8c](https://github.com/clickbytes/NOVA-X/tree/d2c5d9076553de8eced9b230ee4654c371979c8c/research/pca). Inherited design concepts are motivation, not MOSAIC evidence. Existing [research-boilerplate framework](https://github.com/clickbytes/research-boilerplate/blob/main/docs/FRAMEWORK.md) inspected; GRP is a new local pilot and does not change it.
+
+External prior-art queue (not read in this iteration; no claims based on them): architecture exploration (MosaicSim, gem5), graph partitioning (METIS, hypergraph methods), multiobjective optimization, chiplet economics and yield models, UCIe interface costs, PIM/CIM (UPMEM, Ambit), FPGA/CGRA, NoC placement and routing, active memory and memory consistency. Identify primary sources, versions, quantitative assumptions and reading levels before M02. Name MOSAIC is chosen by author; other uses exist, no trademark or novelty claim.

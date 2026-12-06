@@ -1,0 +1,1089 @@
+{
+  "cases": {
+    "empty": {
+      "candidates": [
+        {
+          "cut_cost": 0,
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B"
+            ],
+            [
+              "C"
+            ],
+            [
+              "D"
+            ]
+          ],
+          "integration_cost": 0,
+          "module_count": 4
+        },
+        {
+          "cut_cost": 0,
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B"
+            ],
+            [
+              "C",
+              "D"
+            ]
+          ],
+          "integration_cost": 1,
+          "module_count": 3
+        },
+        {
+          "cut_cost": 0,
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "D"
+            ]
+          ],
+          "integration_cost": 1,
+          "module_count": 3
+        },
+        {
+          "cut_cost": 0,
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          "integration_cost": 3,
+          "module_count": 2
+        },
+        {
+          "cut_cost": 0,
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C"
+            ]
+          ],
+          "integration_cost": 1,
+          "module_count": 3
+        },
+        {
+          "cut_cost": 0,
+          "groups": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "C"
+            ],
+            [
+              "D"
+            ]
+          ],
+          "integration_cost": 1,
+          "module_count": 3
+        },
+        {
+          "cut_cost": 0,
+          "groups": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "C",
+              "D"
+            ]
+          ],
+          "integration_cost": 2,
+          "module_count": 2
+        },
+        {
+          "cut_cost": 0,
+          "groups": [
+            [
+              "A",
+              "B",
+              "C"
+            ],
+            [
+              "D"
+            ]
+          ],
+          "integration_cost": 3,
+          "module_count": 2
+        },
+        {
+          "cut_cost": 0,
+          "groups": [
+            [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          "integration_cost": 6,
+          "module_count": 1
+        },
+        {
+          "cut_cost": 0,
+          "groups": [
+            [
+              "A",
+              "B",
+              "D"
+            ],
+            [
+              "C"
+            ]
+          ],
+          "integration_cost": 3,
+          "module_count": 2
+        },
+        {
+          "cut_cost": 0,
+          "groups": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B"
+            ],
+            [
+              "D"
+            ]
+          ],
+          "integration_cost": 1,
+          "module_count": 3
+        },
+        {
+          "cut_cost": 0,
+          "groups": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "D"
+            ]
+          ],
+          "integration_cost": 2,
+          "module_count": 2
+        },
+        {
+          "cut_cost": 0,
+          "groups": [
+            [
+              "A",
+              "C",
+              "D"
+            ],
+            [
+              "B"
+            ]
+          ],
+          "integration_cost": 3,
+          "module_count": 2
+        },
+        {
+          "cut_cost": 0,
+          "groups": [
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B"
+            ],
+            [
+              "C"
+            ]
+          ],
+          "integration_cost": 1,
+          "module_count": 3
+        },
+        {
+          "cut_cost": 0,
+          "groups": [
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "C"
+            ]
+          ],
+          "integration_cost": 2,
+          "module_count": 2
+        }
+      ],
+      "frontier": [
+        {
+          "costs": [
+            0,
+            0
+          ],
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B"
+            ],
+            [
+              "C"
+            ],
+            [
+              "D"
+            ]
+          ]
+        }
+      ]
+    },
+    "paired": {
+      "candidates": [
+        {
+          "cut_cost": 20,
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B"
+            ],
+            [
+              "C"
+            ],
+            [
+              "D"
+            ]
+          ],
+          "integration_cost": 0,
+          "module_count": 4
+        },
+        {
+          "cut_cost": 10,
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B"
+            ],
+            [
+              "C",
+              "D"
+            ]
+          ],
+          "integration_cost": 1,
+          "module_count": 3
+        },
+        {
+          "cut_cost": 20,
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "D"
+            ]
+          ],
+          "integration_cost": 1,
+          "module_count": 3
+        },
+        {
+          "cut_cost": 10,
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          "integration_cost": 3,
+          "module_count": 2
+        },
+        {
+          "cut_cost": 20,
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C"
+            ]
+          ],
+          "integration_cost": 1,
+          "module_count": 3
+        },
+        {
+          "cut_cost": 10,
+          "groups": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "C"
+            ],
+            [
+              "D"
+            ]
+          ],
+          "integration_cost": 1,
+          "module_count": 3
+        },
+        {
+          "cut_cost": 0,
+          "groups": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "C",
+              "D"
+            ]
+          ],
+          "integration_cost": 2,
+          "module_count": 2
+        },
+        {
+          "cut_cost": 10,
+          "groups": [
+            [
+              "A",
+              "B",
+              "C"
+            ],
+            [
+              "D"
+            ]
+          ],
+          "integration_cost": 3,
+          "module_count": 2
+        },
+        {
+          "cut_cost": 0,
+          "groups": [
+            [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          "integration_cost": 6,
+          "module_count": 1
+        },
+        {
+          "cut_cost": 10,
+          "groups": [
+            [
+              "A",
+              "B",
+              "D"
+            ],
+            [
+              "C"
+            ]
+          ],
+          "integration_cost": 3,
+          "module_count": 2
+        },
+        {
+          "cut_cost": 20,
+          "groups": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B"
+            ],
+            [
+              "D"
+            ]
+          ],
+          "integration_cost": 1,
+          "module_count": 3
+        },
+        {
+          "cut_cost": 20,
+          "groups": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "D"
+            ]
+          ],
+          "integration_cost": 2,
+          "module_count": 2
+        },
+        {
+          "cut_cost": 10,
+          "groups": [
+            [
+              "A",
+              "C",
+              "D"
+            ],
+            [
+              "B"
+            ]
+          ],
+          "integration_cost": 3,
+          "module_count": 2
+        },
+        {
+          "cut_cost": 20,
+          "groups": [
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B"
+            ],
+            [
+              "C"
+            ]
+          ],
+          "integration_cost": 1,
+          "module_count": 3
+        },
+        {
+          "cut_cost": 20,
+          "groups": [
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "C"
+            ]
+          ],
+          "integration_cost": 2,
+          "module_count": 2
+        }
+      ],
+      "frontier": [
+        {
+          "costs": [
+            20,
+            0
+          ],
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B"
+            ],
+            [
+              "C"
+            ],
+            [
+              "D"
+            ]
+          ]
+        },
+        {
+          "costs": [
+            10,
+            1
+          ],
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B"
+            ],
+            [
+              "C",
+              "D"
+            ]
+          ]
+        },
+        {
+          "costs": [
+            10,
+            1
+          ],
+          "groups": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "C"
+            ],
+            [
+              "D"
+            ]
+          ]
+        },
+        {
+          "costs": [
+            0,
+            2
+          ],
+          "groups": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "C",
+              "D"
+            ]
+          ]
+        }
+      ]
+    },
+    "uniform": {
+      "candidates": [
+        {
+          "cut_cost": 6,
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B"
+            ],
+            [
+              "C"
+            ],
+            [
+              "D"
+            ]
+          ],
+          "integration_cost": 0,
+          "module_count": 4
+        },
+        {
+          "cut_cost": 5,
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B"
+            ],
+            [
+              "C",
+              "D"
+            ]
+          ],
+          "integration_cost": 1,
+          "module_count": 3
+        },
+        {
+          "cut_cost": 5,
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "D"
+            ]
+          ],
+          "integration_cost": 1,
+          "module_count": 3
+        },
+        {
+          "cut_cost": 3,
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          "integration_cost": 3,
+          "module_count": 2
+        },
+        {
+          "cut_cost": 5,
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C"
+            ]
+          ],
+          "integration_cost": 1,
+          "module_count": 3
+        },
+        {
+          "cut_cost": 5,
+          "groups": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "C"
+            ],
+            [
+              "D"
+            ]
+          ],
+          "integration_cost": 1,
+          "module_count": 3
+        },
+        {
+          "cut_cost": 4,
+          "groups": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "C",
+              "D"
+            ]
+          ],
+          "integration_cost": 2,
+          "module_count": 2
+        },
+        {
+          "cut_cost": 3,
+          "groups": [
+            [
+              "A",
+              "B",
+              "C"
+            ],
+            [
+              "D"
+            ]
+          ],
+          "integration_cost": 3,
+          "module_count": 2
+        },
+        {
+          "cut_cost": 0,
+          "groups": [
+            [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          "integration_cost": 6,
+          "module_count": 1
+        },
+        {
+          "cut_cost": 3,
+          "groups": [
+            [
+              "A",
+              "B",
+              "D"
+            ],
+            [
+              "C"
+            ]
+          ],
+          "integration_cost": 3,
+          "module_count": 2
+        },
+        {
+          "cut_cost": 5,
+          "groups": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B"
+            ],
+            [
+              "D"
+            ]
+          ],
+          "integration_cost": 1,
+          "module_count": 3
+        },
+        {
+          "cut_cost": 4,
+          "groups": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "D"
+            ]
+          ],
+          "integration_cost": 2,
+          "module_count": 2
+        },
+        {
+          "cut_cost": 3,
+          "groups": [
+            [
+              "A",
+              "C",
+              "D"
+            ],
+            [
+              "B"
+            ]
+          ],
+          "integration_cost": 3,
+          "module_count": 2
+        },
+        {
+          "cut_cost": 5,
+          "groups": [
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B"
+            ],
+            [
+              "C"
+            ]
+          ],
+          "integration_cost": 1,
+          "module_count": 3
+        },
+        {
+          "cut_cost": 4,
+          "groups": [
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "C"
+            ]
+          ],
+          "integration_cost": 2,
+          "module_count": 2
+        }
+      ],
+      "frontier": [
+        {
+          "costs": [
+            6,
+            0
+          ],
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B"
+            ],
+            [
+              "C"
+            ],
+            [
+              "D"
+            ]
+          ]
+        },
+        {
+          "costs": [
+            5,
+            1
+          ],
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B"
+            ],
+            [
+              "C",
+              "D"
+            ]
+          ]
+        },
+        {
+          "costs": [
+            5,
+            1
+          ],
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "D"
+            ]
+          ]
+        },
+        {
+          "costs": [
+            3,
+            3
+          ],
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B",
+              "C",
+              "D"
+            ]
+          ]
+        },
+        {
+          "costs": [
+            5,
+            1
+          ],
+          "groups": [
+            [
+              "A"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C"
+            ]
+          ]
+        },
+        {
+          "costs": [
+            5,
+            1
+          ],
+          "groups": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "C"
+            ],
+            [
+              "D"
+            ]
+          ]
+        },
+        {
+          "costs": [
+            4,
+            2
+          ],
+          "groups": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "C",
+              "D"
+            ]
+          ]
+        },
+        {
+          "costs": [
+            3,
+            3
+          ],
+          "groups": [
+            [
+              "A",
+              "B",
+              "C"
+            ],
+            [
+              "D"
+            ]
+          ]
+        },
+        {
+          "costs": [
+            0,
+            6
+          ],
+          "groups": [
+            [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          ]
+        },
+        {
+          "costs": [
+            3,
+            3
+          ],
+          "groups": [
+            [
+              "A",
+              "B",
+              "D"
+            ],
+            [
+              "C"
+            ]
+          ]
+        },
+        {
+          "costs": [
+            5,
+            1
+          ],
+          "groups": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B"
+            ],
+            [
+              "D"
+            ]
+          ]
+        },
+        {
+          "costs": [
+            4,
+            2
+          ],
+          "groups": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "D"
+            ]
+          ]
+        },
+        {
+          "costs": [
+            3,
+            3
+          ],
+          "groups": [
+            [
+              "A",
+              "C",
+              "D"
+            ],
+            [
+              "B"
+            ]
+          ]
+        },
+        {
+          "costs": [
+            5,
+            1
+          ],
+          "groups": [
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B"
+            ],
+            [
+              "C"
+            ]
+          ]
+        },
+        {
+          "costs": [
+            4,
+            2
+          ],
+          "groups": [
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "C"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "invalid_rejected": 5,
+  "partitions_per_case": 15,
+  "protocol": "E-0001",
+  "scope": "synthetic arbitrary integer units; not hardware"
+}

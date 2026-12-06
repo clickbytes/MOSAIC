@@ -1,0 +1,18 @@
+{
+  "id": "E-9999",
+  "kind": "experiment",
+  "title": "Example only (not registered)",
+  "status": "planned",
+  "requires": [
+    "M-0001"
+  ],
+  "links": [
+    {
+      "rel": "tests",
+      "target": "H-0001"
+    }
+  ],
+  "artifacts": [
+    "experiments/E-9999/PROTOCOL.md"
+  ]
+}
