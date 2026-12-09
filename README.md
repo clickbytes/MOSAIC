@@ -49,3 +49,9 @@ NOVA-X is a candidate engine and source of PCA/active-memory concepts; MOSAIC in
 ## Current evidence
 
 M00 and M01 passed the initial CI controls: 2/8 gates (25%) for implementation and bounded acceptance. [E-0001 report](experiments/E-0001/REPORT.md). This is only framework and synthetic partition correctness, not hardware validation. Next M02: source audit and dimensional cost model. All architectural hypotheses remain open.
+
+## Licence
+
+Public domain. Everything written for this project (text, data and code) is dedicated to the public domain under [CC0 1.0](LICENSE): no rights are claimed, and anyone may copy, change and use it for any purpose without asking. Third-party material keeps its own licence; it is listed in [`CREDITS.md`](CREDITS.md) and marked file by file in [`REUSE.toml`](REUSE.toml).
+
+If you think I deserve a contribution, please put my name somewhere in credits list. That should warm my heart <3

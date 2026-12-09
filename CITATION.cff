@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "MOSAIC"
+message: "This is an unpublished research programme that has not been peer reviewed. Cite the version you read, by tag."
+type: software
+abstract: >-
+  Modular Optimization of Systems, Architecture, Interconnect and Compute: an
+  independent research laboratory for architectural design-space exploration. A
+  research graph of questions, claims, experiments, results and decisions, with
+  a frozen protocol and the code for each experiment.
+authors:
+  - name: "clickbytes"
+repository-code: "https://github.com/clickbytes/MOSAIC"
+license: CC0-1.0
